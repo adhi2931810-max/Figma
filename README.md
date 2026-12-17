@@ -602,6 +602,7 @@ tailwind.css
 ```
 
 ## OUTPUT:
+<img width="1352" height="782" alt="Screenshot 2026-12-17 101631" src="https://github.com/user-attachments/assets/b4803001-4d2f-4b1a-9b0e-6a0481445630" />
 
 
 ## RESULT:
